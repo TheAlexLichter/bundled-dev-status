@@ -2770,5 +2770,47 @@
         "ownServer": 22
       }
     }
+  },
+  {
+    "date": "2026-12-15T21:34:37.761Z",
+    "viteCommit": "c88b7c42d606c79af71a43bb9275f72fdd1145ab",
+    "rolldownVersion": "1.5.0",
+    "runUrl": "https://github.com/TheAlexLichter/bundled-dev-status/actions/runs/49651870755",
+    "summary": {
+      "all": {
+        "total": 1270,
+        "passed": 930,
+        "files": 105,
+        "filesPassing": 55,
+        "statuses": {
+          "pass": 930,
+          "fail": 0,
+          "todo": 1,
+          "not-run": 0,
+          "triage": 339,
+          "unsupported": 220
+        },
+        "buildOnly": 8,
+        "everyMode": 9,
+        "ownServer": 41
+      },
+      "noSsr": {
+        "total": 1145,
+        "passed": 893,
+        "files": 89,
+        "filesPassing": 53,
+        "statuses": {
+          "pass": 893,
+          "fail": 0,
+          "todo": 1,
+          "not-run": 0,
+          "triage": 251,
+          "unsupported": 218
+        },
+        "buildOnly": 8,
+        "everyMode": 6,
+        "ownServer": 41
+      }
+    }
   }
 ]
